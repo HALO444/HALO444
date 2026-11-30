@@ -28,11 +28,11 @@
         </em>
       </p>
       <p align="center">
-        <a href="mailto:your-email@example.com" title="Email">
+        <a href="mailto:madhushanka.halo44o@gmail.com" title="Email">
           <img src="assets/email.svg" width="32" height="32" alt="Email" />
         </a>
         &nbsp;&nbsp;&nbsp;
-        <a href="https://www.linkedin.com/in/your-username" title="LinkedIn">
+        <a href="https://www.linkedin.com/in/madhushanka440/" title="LinkedIn">
           <img src="assets/linkedin.svg" width="32" height="32" alt="LinkedIn" />
         </a>
       </p>

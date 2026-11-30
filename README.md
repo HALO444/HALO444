@@ -38,7 +38,7 @@
       </p>
     </td>
     <td align="center" width="40%">
-      <img src="about%20me%20.gif" width="230" alt="Abstract monochrome tunnel animation" />
+      <img src="Martin Merlin- Voyager.jpeg" width="230" alt="Abstract monochrome tunnel animation" />
     </td>
   </tr>
 </table>

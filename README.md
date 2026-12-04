@@ -29,7 +29,7 @@
       </p>
       <p align="center">
         <a href="mailto:madhushanka.halo44o@gmail.com" title="Email">
-          <img src="assets/emai.svg" width="32" height="32" alt="Email" />
+          <img src="assets/email.svg" width="32" height="32" alt="Email" />
         </a>
         &nbsp;&nbsp;&nbsp;
         <a href="https://www.linkedin.com/in/madhushanka440/" title="LinkedIn">

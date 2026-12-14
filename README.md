@@ -1,21 +1,11 @@
 <div align="center">
   <img src="assets/banner.jpg" alt="Monochrome wave banner" width="100%" />
-  <h1>Hi, I am Madhushanka</h1>
-  <hr />
-  <h3>Information Systems Undergraduate</h3>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/tagline-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/tagline-light.svg" />
-    <img src="assets/tagline-dark.svg" alt="Who wants to do E v e R y t h i N g" />
-  </picture>
+  
 </div>
 
 <br />
 
-<div align="center">
-  <h3>About me</h3>
-  <hr />
-</div>
+
 
 <table>
   <tr>
